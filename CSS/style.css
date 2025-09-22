@@ -1,0 +1,64 @@
+* {
+
+    margin: 10px;
+
+}
+
+p input {
+    font-size: 23px;
+    color: #000;
+}
+
+
+p {
+    font-size: 23px;
+    font-style: italic;
+}
+
+body {
+    font-size: 22px;
+    font-style: normal;
+    background-color: antiquewhite;
+    width: 100%;
+}
+
+h2 {
+    color: crimson;
+    font-size: 30px;
+    font-style: normal;
+    padding: 0.5em;
+}
+
+h4 {
+    font-size: 23px
+}
+
+
+img {
+    font-size: large;
+    color: darkviolet;
+}
+
+label {
+
+    font-size: 30px;
+    color: green;
+}
+
+button {
+    font-size: 28px;
+    color: darkmagenta;
+
+}
+
+a {
+    font-style: italic;
+    color: cornflowerblue;
+}
+input[type="checkbox"] {
+    transform:scale(2.0);
+    
+}
+input[type="radio"] {
+transform: scale(2);
+}
